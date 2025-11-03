@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Orders - ShopLite</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container flex space-between align-center">
+      <a class="brand" href="index.html">ShopLite</a>
+      <nav class="nav">
+        <a href="dashboard.html">Shop</a>
+        <a href="cart.html">Cart (<span id="nav-cart-count">0</span>)</a>
+        <span class="divider"></span>
+        <a href="login.html" id="nav-login">Login</a>
+        <a href="register.html" id="nav-register">Register</a>
+        <a href="orders.html" id="nav-orders" class="hidden">My Orders</a>
+        <a href="logout.html" id="nav-logout" class="hidden">Logout</a>
+        <span class="divider"></span>
+        <a href="admin-login.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <h1>My Orders</h1>
+    <div id="orders-empty" class="empty hidden">No orders yet.</div>
+    <div class="card">
+      <table class="table">
+        <thead><tr><th>Order ID</th><th>Date</th><th>Total</th><th>Status</th></tr></thead>
+        <tbody id="orders-tbody"></tbody>
+      </table>
+    </div>
+  </main>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+  <script>App.Controllers.orders();</script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orders - Admin - ShopLite</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container flex space-between align-center">
+      <a class="brand" href="index.html">ShopLite</a>
+      <nav class="nav">
+        <a href="admin-dashboard.html">Dashboard</a>
+        <a href="add-product.html">Add Product</a>
+        <a href="admin-customers.html">Customers</a>
+        <a href="admin-logout.html">Logout</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <h1>All Orders</h1>
+    <div class="card">
+      <table class="table">
+        <thead><tr><th>Order ID</th><th>User</th><th>Date</th><th>Total</th><th>Status</th></tr></thead>
+        <tbody id="admin-orders-tbody"></tbody>
+      </table>
+    </div>
+  </main>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+  <script>App.Controllers.adminOrders();</script>
+</body>
+</html>

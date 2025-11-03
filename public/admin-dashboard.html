@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard - ShopLite</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container flex space-between align-center">
+      <a class="brand" href="index.html">ShopLite</a>
+      <nav class="nav">
+        <a href="add-product.html">Add Product</a>
+        <a href="admin-orders.html">View Orders</a>
+        <a href="admin-customers.html">Customers</a>
+        <a href="admin-logout.html">Logout</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <h1>Admin Dashboard</h1>
+    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:1rem;">
+      <div class="card"><h3>Products</h3><p><strong id="stats-products">0</strong></p></div>
+      <div class="card"><h3>Orders</h3><p><strong id="stats-orders">0</strong></p></div>
+      <div class="card"><h3>Customers</h3><p><strong id="stats-customers">0</strong></p></div>
+    </div>
+    <section class="card" style="margin-top:1rem;">
+      <h3>Product List</h3>
+      <ul id="admin-products"></ul>
+    </section>
+  </main>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+  <script>App.Controllers.adminDashboard();</script>
+</body>
+</html>

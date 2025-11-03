@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Logout - ShopLite</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <main class="container" style="padding:2rem 0;">
+    <div class="card">
+      <h2>Logging out...</h2>
+      <p>You will be redirected shortly.</p>
+    </div>
+  </main>
+  <script src="assets/data.js"></script>
+  <script>
+    (function(){
+      Data.logout();
+      setTimeout(()=>{ window.location.href = 'admin-login.html'; }, 600);
+    })();
+  </script>
+</body>
+</html>

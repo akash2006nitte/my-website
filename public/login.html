@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - ShopLite</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container flex space-between align-center">
+      <a class="brand" href="index.html">ShopLite</a>
+      <nav class="nav">
+        <a href="dashboard.html">Shop</a>
+        <a href="cart.html">Cart (<span id="nav-cart-count">0</span>)</a>
+        <span class="divider"></span>
+        <a href="login.html" id="nav-login">Login</a>
+        <a href="register.html" id="nav-register">Register</a>
+        <a href="orders.html" id="nav-orders" class="hidden">My Orders</a>
+        <a href="logout.html" id="nav-logout" class="hidden">Logout</a>
+        <span class="divider"></span>
+        <a href="admin-login.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <h1>Login</h1>
+    <form id="login-form" class="form card">
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required />
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" required />
+      </div>
+      <button class="btn primary block" type="submit">Login</button>
+      <div class="help">No account? <a href="register.html">Register</a></div>
+    </form>
+  </main>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+  <script>App.Controllers.login();</script>
+</body>
+</html>
+

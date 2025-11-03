@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Product - ShopLite</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container flex space-between align-center">
+      <a class="brand" href="index.html">ShopLite</a>
+      <nav class="nav">
+        <a href="admin-dashboard.html">Dashboard</a>
+        <a href="admin-orders.html">View Orders</a>
+        <a href="admin-customers.html">Customers</a>
+        <a href="admin-logout.html">Logout</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <h1>Add Product</h1>
+    <form id="add-product-form" class="form card">
+      <div class="field"><label>Name</label><input name="name" required></div>
+      <div class="row">
+        <div class="field"><label>Price</label><input name="price" type="number" step="0.01" required></div>
+        <div class="field"><label>Stock</label><input name="stock" type="number" required></div>
+      </div>
+      <div class="field"><label>Image URL</label><input name="img" required></div>
+      <div class="field"><label>Description</label><textarea name="desc" rows="4" required></textarea></div>
+      <button class="btn primary" type="submit">Add</button>
+    </form>
+  </main>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+  <script>App.Controllers.adminAddProduct();</script>
+</body>
+</html>
